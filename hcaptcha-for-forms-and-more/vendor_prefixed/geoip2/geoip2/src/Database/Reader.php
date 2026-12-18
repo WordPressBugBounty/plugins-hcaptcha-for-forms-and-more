@@ -14,8 +14,8 @@ use HCaptcha\Vendors\GeoIp2\Model\Domain;
 use HCaptcha\Vendors\GeoIp2\Model\Enterprise;
 use HCaptcha\Vendors\GeoIp2\Model\Isp;
 use HCaptcha\Vendors\GeoIp2\ProviderInterface;
-use HCaptcha\Vendors\MaxMind\Db\Reader as DbReader;
-use HCaptcha\Vendors\MaxMind\Db\Reader\InvalidDatabaseException;
+use MaxMind\Db\Reader as DbReader;
+use MaxMind\Db\Reader\InvalidDatabaseException;
 /**
  * Instances of this class provide a reader for the GeoIP2 database format.
  * IP addresses can be looked up using the database specific methods.
