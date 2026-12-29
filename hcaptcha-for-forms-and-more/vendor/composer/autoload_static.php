@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
+class ComposerStaticInit586597bce7f58275b65dcc46e9261360
 {
     public static $prefixLengthsPsr4 = array (
         'K' =>
@@ -119,7 +119,9 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\DownloadManager\\Login' => __DIR__ . '/../..' . '/src/php/DownloadManager/Login.php',
         'HCaptcha\\DownloadManager\\Register' => __DIR__ . '/../..' . '/src/php/DownloadManager/Register.php',
         'HCaptcha\\EasyDigitalDownloads\\Checkout' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/Checkout.php',
+        'HCaptcha\\EasyDigitalDownloads\\CheckoutGrant' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/CheckoutGrant.php',
         'HCaptcha\\EasyDigitalDownloads\\CheckoutLogin' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/CheckoutLogin.php',
+        'HCaptcha\\EasyDigitalDownloads\\Gateway' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/Gateway.php',
         'HCaptcha\\EasyDigitalDownloads\\Login' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/Login.php',
         'HCaptcha\\EasyDigitalDownloads\\LostPassword' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/LostPassword.php',
         'HCaptcha\\EasyDigitalDownloads\\Register' => __DIR__ . '/../..' . '/src/php/EasyDigitalDownloads/Register.php',
@@ -134,11 +136,13 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\EssentialAddons\\Register' => __DIR__ . '/../..' . '/src/php/EssentialAddons/Register.php',
         'HCaptcha\\EssentialBlocks\\Form' => __DIR__ . '/../..' . '/src/php/EssentialBlocks/Form.php',
         'HCaptcha\\EventsManager\\Booking' => __DIR__ . '/../..' . '/src/php/EventsManager/Booking.php',
+        'HCaptcha\\EventsManager\\BookingGrant' => __DIR__ . '/../..' . '/src/php/EventsManager/BookingGrant.php',
         'HCaptcha\\FluentForm\\Form' => __DIR__ . '/../..' . '/src/php/FluentForm/Form.php',
         'HCaptcha\\FormidableForms\\Form' => __DIR__ . '/../..' . '/src/php/FormidableForms/Form.php',
         'HCaptcha\\Forminator\\Form' => __DIR__ . '/../..' . '/src/php/Forminator/Form.php',
         'HCaptcha\\Forminator\\PaymentGrant' => __DIR__ . '/../..' . '/src/php/Forminator/PaymentGrant.php',
         'HCaptcha\\GiveWP\\Base' => __DIR__ . '/../..' . '/src/php/GiveWP/Base.php',
+        'HCaptcha\\GiveWP\\DonationGrant' => __DIR__ . '/../..' . '/src/php/GiveWP/DonationGrant.php',
         'HCaptcha\\GiveWP\\DonorDashboard' => __DIR__ . '/../..' . '/src/php/GiveWP/DonorDashboard.php',
         'HCaptcha\\GiveWP\\Form' => __DIR__ . '/../..' . '/src/php/GiveWP/Form.php',
         'HCaptcha\\GiveWP\\PayPalGrant' => __DIR__ . '/../..' . '/src/php/GiveWP/PayPalGrant.php',
@@ -150,10 +154,12 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\Helpers\\CloudflareDetector' => __DIR__ . '/../..' . '/src/php/Helpers/CloudflareDetector.php',
         'HCaptcha\\Helpers\\DB' => __DIR__ . '/../..' . '/src/php/Helpers/DB.php',
         'HCaptcha\\Helpers\\EntryData' => __DIR__ . '/../..' . '/src/php/Helpers/EntryData.php',
+        'HCaptcha\\Helpers\\FormGrant' => __DIR__ . '/../..' . '/src/php/Helpers/FormGrant.php',
         'HCaptcha\\Helpers\\FormSubmitTime' => __DIR__ . '/../..' . '/src/php/Helpers/FormSubmitTime.php',
         'HCaptcha\\Helpers\\FormSubmitTimeStore' => __DIR__ . '/../..' . '/src/php/Helpers/FormSubmitTimeStore.php',
         'HCaptcha\\Helpers\\HCaptcha' => __DIR__ . '/../..' . '/src/php/Helpers/HCaptcha.php',
         'HCaptcha\\Helpers\\Install' => __DIR__ . '/../..' . '/src/php/Helpers/Install.php',
+        'HCaptcha\\Helpers\\Interactivity' => __DIR__ . '/../..' . '/src/php/Helpers/Interactivity.php',
         'HCaptcha\\Helpers\\LoginAttempts' => __DIR__ . '/../..' . '/src/php/Helpers/LoginAttempts.php',
         'HCaptcha\\Helpers\\Minify\\CSS' => __DIR__ . '/../..' . '/src/php/Helpers/Minify/CSS.php',
         'HCaptcha\\Helpers\\Minify\\JS' => __DIR__ . '/../..' . '/src/php/Helpers/Minify/JS.php',
@@ -175,6 +181,7 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\LearnPress\\Checkout' => __DIR__ . '/../..' . '/src/php/LearnPress/Checkout.php',
         'HCaptcha\\LearnPress\\Login' => __DIR__ . '/../..' . '/src/php/LearnPress/Login.php',
         'HCaptcha\\LearnPress\\Register' => __DIR__ . '/../..' . '/src/php/LearnPress/Register.php',
+        'HCaptcha\\LearnPress\\RestVerification' => __DIR__ . '/../..' . '/src/php/LearnPress/RestVerification.php',
         'HCaptcha\\LoginSignupPopup\\Login' => __DIR__ . '/../..' . '/src/php/LoginSignupPopup/Login.php',
         'HCaptcha\\LoginSignupPopup\\Register' => __DIR__ . '/../..' . '/src/php/LoginSignupPopup/Register.php',
         'HCaptcha\\MEC\\Booking' => __DIR__ . '/../..' . '/src/php/MEC/Booking.php',
@@ -187,6 +194,7 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\MemberPress\\Login' => __DIR__ . '/../..' . '/src/php/MemberPress/Login.php',
         'HCaptcha\\MemberPress\\LostPassword' => __DIR__ . '/../..' . '/src/php/MemberPress/LostPassword.php',
         'HCaptcha\\MemberPress\\Register' => __DIR__ . '/../..' . '/src/php/MemberPress/Register.php',
+        'HCaptcha\\MemberPress\\SignupGrant' => __DIR__ . '/../..' . '/src/php/MemberPress/SignupGrant.php',
         'HCaptcha\\MetForm\\Form' => __DIR__ . '/../..' . '/src/php/MetForm/Form.php',
         'HCaptcha\\MigrationWizard\\DetectionResult' => __DIR__ . '/../..' . '/src/php/MigrationWizard/DetectionResult.php',
         'HCaptcha\\MigrationWizard\\Detectors\\ACFEDetector' => __DIR__ . '/../..' . '/src/php/MigrationWizard/Detectors/ACFEDetector.php',
@@ -250,6 +258,7 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\NF\\Base' => __DIR__ . '/../..' . '/src/php/NF/Base.php',
         'HCaptcha\\NF\\Field' => __DIR__ . '/../..' . '/src/php/NF/Field.php',
         'HCaptcha\\NF\\NF' => __DIR__ . '/../..' . '/src/php/NF/NF.php',
+        'HCaptcha\\NF\\UploadGrant' => __DIR__ . '/../..' . '/src/php/NF/UploadGrant.php',
         'HCaptcha\\NativeCaptcha\\Brevo' => __DIR__ . '/../..' . '/src/php/NativeCaptcha/Brevo.php',
         'HCaptcha\\NativeCaptcha\\CF7Apps' => __DIR__ . '/../..' . '/src/php/NativeCaptcha/CF7Apps.php',
         'HCaptcha\\NativeCaptcha\\ContactForm7Addon' => __DIR__ . '/../..' . '/src/php/NativeCaptcha/ContactForm7Addon.php',
@@ -259,10 +268,13 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\NativeCaptcha\\OptionFilter' => __DIR__ . '/../..' . '/src/php/NativeCaptcha/OptionFilter.php',
         'HCaptcha\\Otter\\Form' => __DIR__ . '/../..' . '/src/php/Otter/Form.php',
         'HCaptcha\\Passster\\Protect' => __DIR__ . '/../..' . '/src/php/Passster/Protect.php',
+        'HCaptcha\\Passster\\UnlockGrant' => __DIR__ . '/../..' . '/src/php/Passster/UnlockGrant.php',
         'HCaptcha\\PasswordProtected\\Protect' => __DIR__ . '/../..' . '/src/php/PasswordProtected/Protect.php',
         'HCaptcha\\ProfileBuilder\\Login' => __DIR__ . '/../..' . '/src/php/ProfileBuilder/Login.php',
         'HCaptcha\\ProfileBuilder\\LostPassword' => __DIR__ . '/../..' . '/src/php/ProfileBuilder/LostPassword.php',
         'HCaptcha\\ProfileBuilder\\Register' => __DIR__ . '/../..' . '/src/php/ProfileBuilder/Register.php',
+        'HCaptcha\\ProtectContent\\ActivityPub' => __DIR__ . '/../..' . '/src/php/ProtectContent/ActivityPub.php',
+        'HCaptcha\\ProtectContent\\ArchiveUrls' => __DIR__ . '/../..' . '/src/php/ProtectContent/ArchiveUrls.php',
         'HCaptcha\\ProtectContent\\ProtectContent' => __DIR__ . '/../..' . '/src/php/ProtectContent/ProtectContent.php',
         'HCaptcha\\Quform\\Quform' => __DIR__ . '/../..' . '/src/php/Quform/Quform.php',
         'HCaptcha\\Scoper\\Scoper' => __DIR__ . '/../..' . '/.php-scoper/src/Scoper.php',
@@ -287,6 +299,7 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\Spectra\\Form' => __DIR__ . '/../..' . '/src/php/Spectra/Form.php',
         'HCaptcha\\Subscriber\\Form' => __DIR__ . '/../..' . '/src/php/Subscriber/Form.php',
         'HCaptcha\\SupportCandy\\Base' => __DIR__ . '/../..' . '/src/php/SupportCandy/Base.php',
+        'HCaptcha\\SupportCandy\\Chatbot' => __DIR__ . '/../..' . '/src/php/SupportCandy/Chatbot.php',
         'HCaptcha\\SupportCandy\\Form' => __DIR__ . '/../..' . '/src/php/SupportCandy/Form.php',
         'HCaptcha\\SupportCandy\\Portal' => __DIR__ . '/../..' . '/src/php/SupportCandy/Portal.php',
         'HCaptcha\\ThemeMyLogin\\Assets' => __DIR__ . '/../..' . '/src/php/ThemeMyLogin/Assets.php',
@@ -386,6 +399,8 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
         'HCaptcha\\WPDiscuz\\Comment' => __DIR__ . '/../..' . '/src/php/WPDiscuz/Comment.php',
         'HCaptcha\\WPDiscuz\\Subscribe' => __DIR__ . '/../..' . '/src/php/WPDiscuz/Subscribe.php',
         'HCaptcha\\WPForms\\Form' => __DIR__ . '/../..' . '/src/php/WPForms/Form.php',
+        'HCaptcha\\WPForms\\Upload' => __DIR__ . '/../..' . '/src/php/WPForms/Upload.php',
+        'HCaptcha\\WPForo\\AuthForm' => __DIR__ . '/../..' . '/src/php/WPForo/AuthForm.php',
         'HCaptcha\\WPForo\\Base' => __DIR__ . '/../..' . '/src/php/WPForo/Base.php',
         'HCaptcha\\WPForo\\Login' => __DIR__ . '/../..' . '/src/php/WPForo/Login.php',
         'HCaptcha\\WPForo\\LostPassword' => __DIR__ . '/../..' . '/src/php/WPForo/LostPassword.php',
@@ -413,9 +428,9 @@ class ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc4bb695be60f1f30a9b9d62d6b6b08a5::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit586597bce7f58275b65dcc46e9261360::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit586597bce7f58275b65dcc46e9261360::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit586597bce7f58275b65dcc46e9261360::$classMap;
 
         }, null, ClassLoader::class);
     }
