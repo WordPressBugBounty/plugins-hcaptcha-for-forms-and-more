@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'hcaptcha/hcaptcha-wordpress-plugin',
-        'pretty_version' => '5.7.0',
-        'version' => '5.7.0.0',
-        'reference' => '2e4f8c5d91ef89daf71d1dad16cbd27d22b14a51',
+        'pretty_version' => '5.8.0',
+        'version' => '5.8.0.0',
+        'reference' => '3bd2b7a2010c4ea7e32c4441c66d47595bfc173a',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'hcaptcha/hcaptcha-wordpress-plugin' => array(
-            'pretty_version' => '5.7.0',
-            'version' => '5.7.0.0',
-            'reference' => '2e4f8c5d91ef89daf71d1dad16cbd27d22b14a51',
+            'pretty_version' => '5.8.0',
+            'version' => '5.8.0.0',
+            'reference' => '3bd2b7a2010c4ea7e32c4441c66d47595bfc173a',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
